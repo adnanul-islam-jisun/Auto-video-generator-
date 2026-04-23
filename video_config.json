@@ -1,0 +1,215 @@
+{
+  "output": {
+    "resolution": [1920, 1080],
+    "fps": 24,
+    "filename": "final_video.mp4"
+  },
+  "clips": [
+    {
+      "image": "Gemini_Generated_Image_1wh5p91wh5p91wh5.png",
+      "voiceover": "main_voice.m4a",
+      "duration": 6.8,
+      "transition": "fade_black",
+      "subtitle": {
+        "text": "To build an automated video editing tool using Python, you should focus on a Script-based Post-Production methodology.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "Gemini_Generated_Image_wy8uddwy8uddwy8u.png",
+      "voiceover": "main_voice.m4a",
+      "duration": 6.4,
+      "transition": "crossfade",
+      "subtitle": {
+        "text": "This approach treats video editing like a set of instructions rather than a manual drag-and-drop process.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-20 at 20.58.49.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 5.6,
+      "transition": "slide_left",
+      "subtitle": {
+        "text": "The backbone of this project is MoviePy, a Python library designed for video editing.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-20 at 20.58.51.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 4.8,
+      "transition": "crossfade",
+      "subtitle": {
+        "text": "It allows you to manipulate clips, handle audio, and apply effects programmatically.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.48.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 7.6,
+      "transition": "fade_black",
+      "subtitle": {
+        "text": "It works by treating every image and audio file as a clip object that can be stacked or sequenced.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.49 (1).jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 6.8,
+      "transition": "slide_left",
+      "subtitle": {
+        "text": "Phase A: Resource Preparation. You organize your inputs into specific folders: one for Images, one for Voiceovers.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.49 (2).jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 8.8,
+      "transition": "crossfade",
+      "subtitle": {
+        "text": "Instead of hardcoding details, you use a configuration file. This file maps which image corresponds to which voiceover and specifies the Duration.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.49.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 6.4,
+      "transition": "fade_black",
+      "subtitle": {
+        "text": "Phase B: Processing the Visuals. Python reads the images and converts them into static video clips.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.50 (1).jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 6.8,
+      "transition": "crossfade",
+      "subtitle": {
+        "text": "Since images don't have a natural length, the script assigns the duration you defined in your configuration.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.50 (2).jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 5.6,
+      "transition": "slide_left",
+      "subtitle": {
+        "text": "To avoid a choppy look, you program a Cross-Fade or Slide effect between clips.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.50 (3).jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 9.2,
+      "transition": "fade_black",
+      "subtitle": {
+        "text": "Phase C: Audio Integration. The script loads your voice file. If you want the images to change exactly when the voiceover changes topics,",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.50.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 6.0,
+      "transition": "crossfade",
+      "subtitle": {
+        "text": "the script calculates the timestamp of the audio and adjusts the image duration to match.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.51.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 9.2,
+      "transition": "slide_left",
+      "subtitle": {
+        "text": "If you add background music, the script can automatically lower the music volume whenever the voiceover is active and raise it during silences.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "Gemini_Generated_Image_1wh5p91wh5p91wh5.png",
+      "voiceover": "main_voice.m4a",
+      "duration": 12.0,
+      "transition": "fade_black",
+      "subtitle": {
+        "text": "Phase D: Rendering and Export. Python stacks these layers. The bottom layer is the background music, the middle layer is the image sequence, and the top layer is the voiceover.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "Gemini_Generated_Image_wy8uddwy8uddwy8u.png",
+      "voiceover": "main_voice.m4a",
+      "duration": 9.2,
+      "transition": "crossfade",
+      "subtitle": {
+        "text": "The final step is the Render. Python uses a backend tool called FFmpeg to compress all these elements into a standard .mp4 file.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-20 at 20.58.49.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 8.4,
+      "transition": "slide_left",
+      "subtitle": {
+        "text": "Why this is better than manual editing? Consistency: Every video will have the exact same resolution, frame rate, and volume levels.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.48.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 8.8,
+      "transition": "crossfade",
+      "subtitle": {
+        "text": "Scalability: Once the script is ready, making 1 video or 100 videos takes almost the same amount of effort from your side.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.49 (1).jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 12.4,
+      "transition": "fade_black",
+      "subtitle": {
+        "text": "Randomization: By using a Random logic in your code, you can ensure that even if you use the same images, no two videos look exactly the same due to varying transitions.",
+        "position": "bottom"
+      }
+    },
+    {
+      "image": "WhatsApp Image 2026-04-23 at 17.22.51.jpeg",
+      "voiceover": "main_voice.m4a",
+      "duration": 10.8,
+      "transition": "slide_left",
+      "subtitle": {
+        "text": "The Workflow Diagram. Input: Images + Voiceover + Settings. Processing: Python Script creates a timeline. Effect Layer: Random transitions and audio leveling are applied. Output: Final MP4 video.",
+        "position": "bottom"
+      }
+    }
+  ],
+  "watermark": {
+    "enabled": false,
+    "file": "logo.png",
+    "position": "top_right",
+    "opacity": 0.8,
+    "size": 150,
+    "margin": 20
+  },
+  "subtitles": {
+    "enabled": true,
+    "default_font": "Arial",
+    "default_font_size": 40,
+    "default_color": "white",
+    "default_bg_color": "rgba(0,0,0,0.6)",
+    "default_position": "bottom"
+  }
+}

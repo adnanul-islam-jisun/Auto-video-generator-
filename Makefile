@@ -1,0 +1,61 @@
+# Auto Video Create - Makefile
+
+# Variables
+PYTHON = python3
+PIP = pip3
+CONFIG = video_config.json
+SRC_DIR = src
+OUTPUT_DIR = output
+
+.PHONY: help setup run dry-run test clean
+
+# Default target
+help:
+	@echo "=================================================="
+	@echo "       AUTO VIDEO CREATE - CONTROL PANEL"
+	@echo "=================================================="
+	@echo "Usage:"
+	@echo "  make setup     - Install dependencies (FFmpeg + Python libs)"
+	@echo "  make run       - Generate video using video_config.json"
+	@echo "  make dry-run   - Validate configuration without rendering"
+	@echo "  make test      - Create sample assets and run a test render"
+	@echo "  make clean     - Remove output videos and Python cache"
+	@echo "=================================================="
+
+# Install system and python dependencies
+setup:
+	@echo "[Setup] Installing FFmpeg via Homebrew..."
+	brew install ffmpeg || echo "FFmpeg already installed or Homebrew not found."
+	@echo "[Setup] Installing Python dependencies..."
+	$(PIP) install -r requirements.txt
+	@echo "[Setup] Done."
+
+# Generate final video
+run:
+	@echo "[Run] Generating video..."
+	$(PYTHON) -m src.main --config $(CONFIG)
+
+# Validate config only
+dry-run:
+	@echo "[Dry Run] Validating configuration..."
+	$(PYTHON) -m src.main --config $(CONFIG) --dry-run
+
+# Run a full test with auto-generated sample assets
+test:
+	@echo "[Test] Creating sample assets..."
+	@mkdir -p assets/images assets/watermark assets/voiceovers assets/music
+	@$(PYTHON) -c "from PIL import Image; import os; \
+	colors = [(52, 152, 219), (46, 204, 113), (231, 76, 60)]; \
+	[Image.new('RGB', (800, 600), c).save(f'assets/images/image{i+1}.jpg') for i, c in enumerate(colors)]; \
+	wm = Image.new('RGBA', (200, 60), (255, 255, 255, 180)); \
+	wm.save('assets/watermark/logo.png')"
+	@echo "[Test] Assets created. Starting render..."
+	$(PYTHON) -m src.main --config $(CONFIG)
+
+# Cleanup
+clean:
+	@echo "[Clean] Removing output videos..."
+	rm -rf $(OUTPUT_DIR)/*.mp4
+	@echo "[Clean] Removing Python cache files..."
+	find . -type d -name "__pycache__" -exec rm -rf {} +
+	@echo "[Clean] Done."
