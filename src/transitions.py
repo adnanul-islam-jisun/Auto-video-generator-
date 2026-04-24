@@ -108,6 +108,8 @@ def apply_transition(clip_a, clip_b, transition_type, duration=1.0):
         return apply_fade_to_color(clip_a, clip_b, duration, color=(0, 0, 0))
     elif transition_type == "fade_white":
         return apply_fade_to_color(clip_a, clip_b, duration, color=(255, 255, 255))
+    elif transition_type == "none":
+        return concatenate_videoclips([clip_a, clip_b])
     else:
         return concatenate_videoclips([clip_a, clip_b])
 

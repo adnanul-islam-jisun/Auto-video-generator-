@@ -285,8 +285,8 @@ def generate_config_from_mapping(words: list, mapping: list, transition_duration
     if bg_music_file:
         config["background_music"] = {
             "file": bg_music_file,
-            "volume": 0.2,
-            "duck_volume": 0.05
+            "volume": 0.15,
+            "duck_volume": 1.0
         }
 
     return config

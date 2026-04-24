@@ -70,6 +70,7 @@ VALID_TRANSITIONS = [
     "fade_black",
     "fade_white",
     "random",
+    "none",
 ]
 
 

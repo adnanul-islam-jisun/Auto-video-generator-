@@ -1,0 +1,93 @@
+[
+  {
+    "clip_index": 0,
+    "image": "WhatsApp Image 2026-04-20 at 20.58.49.jpeg",
+    "word_start_index": 0,
+    "word_end_index": 20,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 1,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.49 (1).jpeg",
+    "word_start_index": 21,
+    "word_end_index": 53,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 2,
+    "image": "WhatsApp Image 2026-04-20 at 20.58.51.jpeg",
+    "word_start_index": 54,
+    "word_end_index": 72,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 3,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.48.jpeg",
+    "word_start_index": 73,
+    "word_end_index": 83,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 4,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.50.jpeg",
+    "word_start_index": 84,
+    "word_end_index": 105,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 5,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.49 (2).jpeg",
+    "word_start_index": 106,
+    "word_end_index": 119,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 6,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.50 (1).jpeg",
+    "word_start_index": 120,
+    "word_end_index": 134,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 7,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.50 (2).jpeg",
+    "word_start_index": 135,
+    "word_end_index": 142,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 8,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.50 (3).jpeg",
+    "word_start_index": 143,
+    "word_end_index": 158,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 9,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.51.jpeg",
+    "word_start_index": 159,
+    "word_end_index": 176,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 10,
+    "image": "WhatsApp Image 2026-04-23 at 17.22.49.jpeg",
+    "word_start_index": 177,
+    "word_end_index": 198,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 11,
+    "image": "Gemini_Generated_Image_1wh5p91wh5p91wh5.png",
+    "word_start_index": 199,
+    "word_end_index": 212,
+    "transition": "crossfade"
+  },
+  {
+    "clip_index": 12,
+    "image": "Gemini_Generated_Image_wy8uddwy8uddwy8u.png",
+    "word_start_index": 213,
+    "word_end_index": 224,
+    "transition": "crossfade"
+  }
+]

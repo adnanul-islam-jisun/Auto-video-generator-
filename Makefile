@@ -7,7 +7,7 @@ CONFIG = video_config.json
 SRC_DIR = src
 OUTPUT_DIR = output
 
-.PHONY: help setup run dry-run test clean
+.PHONY: help setup run preview dry-run test clean
 
 # Default target
 help:
@@ -17,6 +17,7 @@ help:
 	@echo "Usage:"
 	@echo "  make setup     - Install dependencies (FFmpeg + Python libs)"
 	@echo "  make run       - Generate video using video_config.json"
+	@echo "  make preview   - Fast low-res 15-second render for quick checking"
 	@echo "  make dry-run   - Validate configuration without rendering"
 	@echo "  make test      - Create sample assets and run a test render"
 	@echo "  make clean     - Remove output videos and Python cache"
@@ -24,17 +25,25 @@ help:
 
 # Install system and python dependencies
 setup:
-	@echo "[Setup] Installing FFmpeg and libraqm via Homebrew..."
-	brew install ffmpeg libraqm || echo "Dependencies already installed or Homebrew not found."
-	@echo "[Setup] Installing Python dependencies (reinstalling Pillow for raqm support)..."
-	$(PIP) install --force-reinstall Pillow
-	$(PIP) install -r requirements.txt
-	@echo "[Setup] Done."
+	@echo "[Setup] Installing system dependencies via Homebrew..."
+	brew install ffmpeg libraqm freetype harfbuzz fribidi || echo "Some dependencies might already be installed."
+	@echo "[Setup] Installing Python dependencies from requirements.txt..."
+	$(PYTHON) -m pip install -r requirements.txt
+	@echo "[Setup] Enforcing Bengali support (reinstalling Pillow with RAQM)..."
+	$(PYTHON) -m pip install --upgrade --force-reinstall --no-binary Pillow Pillow
+	@echo "[Setup] Verifying Bengali RAQM support..."
+	@$(PYTHON) -c "from PIL import features; print('  >> RAQM support:', features.check('raqm'))"
+	@echo "[Setup] Done. All dependencies installed."
 
 # Generate final video
 run:
 	@echo "[Run] Generating video..."
 	$(PYTHON) -m src.main --config $(CONFIG)
+
+# Generate fast preview
+preview:
+	@echo "[Preview] Generating 15s low-res preview video..."
+	$(PYTHON) -m src.main --config $(CONFIG) --preview
 
 # Validate config only
 dry-run:

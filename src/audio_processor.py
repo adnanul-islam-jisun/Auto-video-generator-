@@ -148,6 +148,11 @@ def compose_audio(voiceover, music, config):
 
     if music is not None and voiceover is not None:
         duck_vol = config.get("background_music", {}).get("duck_volume", 0.08)
+        
+        # If duck_volume is 1.0, it means no ducking, so we can skip the expensive processing
+        if abs(duck_vol - 1.0) < 0.01:
+            return CompositeAudioClip([music, voiceover])
+            
         print("  [Audio] Applying audio ducking...")
         ducked_music = apply_audio_ducking(music, voiceover, duck_volume=duck_vol)
         return CompositeAudioClip([ducked_music, voiceover])

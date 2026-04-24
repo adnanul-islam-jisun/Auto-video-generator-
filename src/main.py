@@ -49,6 +49,12 @@ Examples:
         help="Disable Ken Burns (zoom/pan) effect on images.",
     )
 
+    parser.add_argument(
+        "--preview",
+        action="store_true",
+        help="Generate a fast, low-resolution 15-second preview of the video.",
+    )
+
     args = parser.parse_args()
 
     # Banner
@@ -83,6 +89,15 @@ Examples:
         print("[Dry Run] Remove --dry-run flag to generate the video.")
         sys.exit(0)
 
+    # Preview mode adjustments
+    if args.preview:
+        print("\n[Preview Mode] Active. Lowering resolution, FPS, and duration...")
+        orig_res = config["output"]["resolution"]
+        config["output"]["resolution"] = [int(orig_res[0] / 3), int(orig_res[1] / 3)]
+        config["output"]["fps"] = 15
+        out_dir = os.path.dirname(config["output"]["filename"])
+        config["output"]["filename"] = os.path.join(out_dir, "preview_video.mp4")
+
     # Full pipeline
     total_start = time.time()
 
@@ -90,6 +105,11 @@ Examples:
         # Compose
         print("\n[Pipeline] Starting video composition...")
         composed = compose_video(config)
+
+        if args.preview:
+            preview_dur = min(15.0, composed.duration)
+            print(f"  [Preview Mode] Trimming video to {preview_dur} seconds...")
+            composed = composed.subclipped(0, preview_dur)
 
         # Render
         print("\n[Pipeline] Starting render...")
