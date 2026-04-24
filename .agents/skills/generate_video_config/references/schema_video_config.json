@@ -1,0 +1,68 @@
+{
+  "_README": "এটি video_config.json এর সম্পূর্ণ স্কিমা এবং গাইডলাইন। ভ্যালুগুলোতে বলা আছে কোনটি Mandatory (বাধ্যতামূলক) এবং কোনটি Optional (ঐচ্ছিক)।",
+  
+  "output": {
+    "_description": "(Mandatory) ভিডিওর আউটপুট সংক্রান্ত বেসিক কনফিগারেশন।",
+    "resolution": "[1080, 1920] -> (Optional) ভিডিওর সাইজ। শর্টস/রিলসের জন্য [1080, 1920], ল্যান্ডস্কেপের জন্য [1920, 1080]। ডিফল্ট: [1080, 1920]",
+    "fps": "24 -> (Optional) ফ্রেম রেট। ডিফল্ট: 24",
+    "filename": "final_video.mp4 -> (Mandatory) ভিডিওটি কী নামে সেভ হবে।"
+  },
+
+  "dynamic_text": {
+    "_description": "(Optional) ভিডিওর মাঝখানে ওয়ার্ড-বাই-ওয়ার্ড হাইলাইটেড টেক্সট দেখানোর সেটিং।",
+    "enabled": "true/false -> (Optional) এটি চালু বা বন্ধ করার জন্য। ডিফল্ট: false",
+    "font": "SolaimanLipi.ttf -> (Optional) ফন্টের নাম (assets/fonts/ ফোল্ডারে থাকতে হবে)।",
+    "font_size": "80 -> (Optional) ফন্টের সাইজ।",
+    "text_color": "white বা rgba(255,255,255,1) -> (Optional) সাধারণ টেক্সটের রঙ।",
+    "highlight_color": "yellow বা rgba(255,255,0,1) -> (Optional) যে শব্দটি বলা হচ্ছে তার রঙ।",
+    "bg_color": "rgba(0,0,0,0.6) -> (Optional) টেক্সটের পেছনের ব্যাকগ্রাউন্ড বক্সের রঙ এবং অপাসিটি।",
+    "position": "center / top / bottom -> (Optional) লেখাটি স্ক্রিনের কোথায় থাকবে।",
+    "y_offset": "250 -> (Optional) পজিশন থেকে লেখাটিকে আরও নিচে নামানোর জন্য। উপরে তুলতে চাইলে - (মাইনাস) ভ্যালু দিন।",
+    "padding_x": "40 -> (Optional) ব্যাকগ্রাউন্ড বক্সের ডানে-বামে প্যাডিং।",
+    "padding_y": "20 -> (Optional) ব্যাকগ্রাউন্ড বক্সের উপরে-নিচে প্যাডিং।",
+    "border_radius": "15 -> (Optional) ব্যাকগ্রাউন্ড বক্সের কোণা কতটুকু গোল হবে।"
+  },
+
+  "background_music": {
+    "_description": "(Optional) ব্যাকগ্রাউন্ড মিউজিক সেটিং।",
+    "file": "bg_music.mp3 -> (Mandatory if enabled) assets/music/ ফোল্ডারের অডিও ফাইলের নাম।",
+    "volume": "0.2 -> (Optional) মিউজিকের রেগুলার ভলিউম (0.0 থেকে 1.0 এর মধ্যে)।",
+    "duck_volume": "0.05 -> (Optional) যখন ভয়েসওভার বাজবে তখন ব্যাকগ্রাউন্ড ভলিউম কমে কত হবে।"
+  },
+
+  "watermark": {
+    "_description": "(Optional) লোগো বা ওয়াটারমার্ক সেটিং।",
+    "enabled": "true/false -> (Optional) চালু বা বন্ধ করার জন্য।",
+    "file": "logo.png -> (Mandatory if enabled) assets/watermark/ ফোল্ডারের লোগো ফাইলের নাম।",
+    "position": "top_right / top_left / bottom_right / bottom_left -> (Optional) লোগোর পজিশন।",
+    "opacity": "0.8 -> (Optional) লোগোর স্বচ্ছতা (0.0 থেকে 1.0)।",
+    "size": "150 -> (Optional) লোগোর সাইজ (পিক্সেলে)।",
+    "margin": "20 -> (Optional) স্ক্রিনের কোণা থেকে দূরত্ব।"
+  },
+
+  "clips": [
+    {
+      "_description": "(Mandatory) ভিডিওর প্রতিটি ক্লিপ বা সিনের বিস্তারিত। এখানে লিস্ট আকারে একাধিক ক্লিপ থাকবে।",
+      "image": "image1.jpg -> (Mandatory) assets/images/ ফোল্ডারের ইমেজের নাম।",
+      "voiceover": "main_voice.m4a -> (Optional) assets/voiceovers/ ফোল্ডারের অডিও ফাইল। যদি না থাকে তবে শুধু ছবি দেখাবে।",
+      "duration": "5.5 -> (Mandatory) এই ক্লিপটি কত সেকেন্ড স্ক্রিনে থাকবে।",
+      "transition": "crossfade / fade_black / slide_left -> (Optional) এই ক্লিপের সাথে পরের ক্লিপের ট্রানজিশন এনিমেশন।",
+      
+      "text_chunks": [
+        {
+          "_description": "(Optional) এই নির্দিষ্ট ক্লিপের টেক্সট অ্যানিমেশন ডেটা।",
+          "start": "0.0 -> (Mandatory) ক্লিপের শুরু থেকে কত সেকেন্ড পরে এই চাংকটি দেখানো শুরু হবে।",
+          "end": "3.5 -> (Mandatory) ক্লিপের শুরু থেকে কত সেকেন্ড পরে এই চাংকটি চলে যাবে।",
+          "words": [
+            {
+              "_description": "(Mandatory) একটি চাংকের ভেতরের প্রতিটি শব্দ এবং তার নির্দিষ্ট টাইমিং।",
+              "word": "স্বয়ংক্রিয় -> (Mandatory) স্ক্রিনে দেখানো শব্দটি।",
+              "start": "0.0 -> (Mandatory) ক্লিপের শুরু থেকে কত সেকেন্ডে শব্দটি হাইলাইট হবে।",
+              "end": "1.0 -> (Mandatory) কত সেকেন্ডে হাইলাইট শেষ হবে।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
