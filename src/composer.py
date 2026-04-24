@@ -11,7 +11,7 @@ from moviepy import ImageClip, CompositeVideoClip
 
 from .image_processor import create_image_clips
 from .transitions import build_sequence_with_transitions
-from .subtitle_engine import process_subtitles
+from .dynamic_text_engine import apply_dynamic_text
 from .audio_processor import load_voiceovers, load_background_music, compose_audio
 
 
@@ -155,8 +155,8 @@ def compose_video(config):
     print("\n[Phase 1/5] Creating image clips...")
     clips = create_image_clips(config, apply_kb=True)
 
-    print("\n[Phase 2/5] Adding subtitles...")
-    clips = process_subtitles(clips, config)
+    print("\n[Phase 2/5] Adding dynamic text...")
+    clips = apply_dynamic_text(clips, config)
 
     print("\n[Phase 3/5] Applying transitions...")
     video = build_sequence_with_transitions(clips, config)

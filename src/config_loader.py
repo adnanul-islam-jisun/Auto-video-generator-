@@ -29,13 +29,17 @@ DEFAULTS = {
         "duration": 5.0,
         "transition": "random",
     },
-    "subtitles": {
+    "dynamic_text": {
         "enabled": False,
-        "default_font": "Arial",
-        "default_font_size": 36,
-        "default_color": "white",
-        "default_bg_color": "rgba(0,0,0,0.6)",
-        "default_position": "bottom",
+        "font": "SolaimanLipi.ttf",
+        "font_size": 55,
+        "text_color": "white",
+        "highlight_color": "yellow",
+        "bg_color": "rgba(0,0,0,0.6)",
+        "position": "center",
+        "padding_x": 40,
+        "padding_y": 20,
+        "border_radius": 15,
     },
     "watermark": {
         "enabled": False,
@@ -55,8 +59,8 @@ VALID_WATERMARK_POSITIONS = [
     "center",
 ]
 
-# Valid positions for subtitle placement
-VALID_SUBTITLE_POSITIONS = ["top", "center", "bottom"]
+# Valid positions for dynamic text
+VALID_DYNAMIC_TEXT_POSITIONS = ["top", "center", "bottom"]
 
 # Valid transition types
 VALID_TRANSITIONS = [
@@ -121,12 +125,12 @@ def _apply_defaults(config):
     for key, value in DEFAULTS["transitions"].items():
         config["transitions"].setdefault(key, value)
 
-    # Subtitles defaults
-    if "subtitles" not in config:
-        config["subtitles"] = dict(DEFAULTS["subtitles"])
+    # Dynamic text defaults
+    if "dynamic_text" not in config:
+        config["dynamic_text"] = dict(DEFAULTS["dynamic_text"])
     else:
-        for key, value in DEFAULTS["subtitles"].items():
-            config["subtitles"].setdefault(key, value)
+        for key, value in DEFAULTS["dynamic_text"].items():
+            config["dynamic_text"].setdefault(key, value)
 
     # Watermark defaults
     if "watermark" not in config:
@@ -227,17 +231,24 @@ def _validate_config(config):
                 f"Valid options: {VALID_TRANSITIONS}"
             )
 
-        # Subtitle validation (if present)
-        if "subtitle" in clip:
-            sub = clip["subtitle"]
-            if "text" not in sub or not sub["text"].strip():
-                errors.append(f"{clip_label}: Subtitle 'text' is required and cannot be empty.")
-            pos = sub.get("position", config["subtitles"]["default_position"])
-            if pos not in VALID_SUBTITLE_POSITIONS:
-                errors.append(
-                    f"{clip_label}: Invalid subtitle position '{pos}'. "
-                    f"Valid: {VALID_SUBTITLE_POSITIONS}"
-                )
+        # Dynamic text chunks validation
+        if "text_chunks" in clip:
+            for j, chunk in enumerate(clip["text_chunks"]):
+                chunk_label = f"{clip_label} -> Chunk {j+1}"
+                if "start" not in chunk or "end" not in chunk:
+                    errors.append(f"{chunk_label}: 'start' and 'end' are required.")
+                elif chunk["start"] >= chunk["end"]:
+                    errors.append(f"{chunk_label}: 'start' must be less than 'end'.")
+                
+                if "words" not in chunk or not isinstance(chunk["words"], list):
+                    errors.append(f"{chunk_label}: 'words' must be a list.")
+                else:
+                    for k, word in enumerate(chunk["words"]):
+                        word_label = f"{chunk_label} -> Word {k+1}"
+                        if "word" not in word or "start" not in word or "end" not in word:
+                            errors.append(f"{word_label}: 'word', 'start', and 'end' are required.")
+                        elif word["start"] >= word["end"]:
+                            errors.append(f"{word_label}: 'start' must be less than 'end'.")
 
     # --- Validate background music ---
     if "background_music" in config:
@@ -288,10 +299,10 @@ def print_config_summary(config):
     num_clips = len(config.get("clips", []))
     has_music = "background_music" in config and "file" in config["background_music"]
     has_watermark = config.get("watermark", {}).get("enabled", False)
-    has_subtitles = config.get("subtitles", {}).get("enabled", False)
+    has_dynamic_text = config.get("dynamic_text", {}).get("enabled", False)
 
-    clips_with_subs = sum(1 for c in config.get("clips", []) if "subtitle" in c)
     clips_with_voice = sum(1 for c in config.get("clips", []) if "voiceover" in c)
+    total_chunks = sum(len(c.get("text_chunks", [])) for c in config.get("clips", []))
 
     print("=" * 50)
     print("  VIDEO CONFIGURATION SUMMARY")
@@ -300,9 +311,9 @@ def print_config_summary(config):
     print(f"  FPS           : {fps}")
     print(f"  Total Clips   : {num_clips}")
     print(f"  With Voiceover: {clips_with_voice}")
-    print(f"  With Subtitle : {clips_with_subs}")
+    print(f"  Text Chunks   : {total_chunks}")
     print(f"  Background    : {'Yes' if has_music else 'No'}")
     print(f"  Watermark     : {'Yes' if has_watermark else 'No'}")
-    print(f"  Subtitles     : {'Enabled' if has_subtitles else 'Disabled'}")
+    print(f"  Dynamic Text  : {'Enabled' if has_dynamic_text else 'Disabled'}")
     print(f"  Output        : {config['output']['filename']}")
     print("=" * 50)

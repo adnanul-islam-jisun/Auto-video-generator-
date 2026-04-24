@@ -1,201 +1,1651 @@
 {
   "output": {
-    "resolution": [1920, 1080],
+    "resolution": [
+      1080,
+      1920
+    ],
     "fps": 24,
     "filename": "final_video.mp4"
   },
+  "dynamic_text": {
+    "enabled": true,
+    "font": "SolaimanLipi.ttf",
+    "font_size": 80,
+    "text_color": "white",
+    "highlight_color": "yellow",
+    "bg_color": "rgba(0,0,0,0.6)",
+    "position": "center",
+    "y_offset": 250,
+    "padding_x": 40,
+    "padding_y": 20,
+    "border_radius": 15
+  },
   "clips": [
-    {
-      "image": "Gemini_Generated_Image_1wh5p91wh5p91wh5.png",
-      "voiceover": "main_voice.m4a",
-      "duration": 6.8,
-      "transition": "fade_black",
-      "subtitle": {
-        "text": "To build an automated video editing tool using Python, you should focus on a Script-based Post-Production methodology.",
-        "position": "bottom"
-      }
-    },
-    {
-      "image": "Gemini_Generated_Image_wy8uddwy8uddwy8u.png",
-      "voiceover": "main_voice.m4a",
-      "duration": 6.4,
-      "transition": "crossfade",
-      "subtitle": {
-        "text": "This approach treats video editing like a set of instructions rather than a manual drag-and-drop process.",
-        "position": "bottom"
-      }
-    },
     {
       "image": "WhatsApp Image 2026-04-20 at 20.58.49.jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 5.6,
-      "transition": "slide_left",
-      "subtitle": {
-        "text": "The backbone of this project is MoviePy, a Python library designed for video editing.",
-        "position": "bottom"
-      }
+      "duration": 6.56,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.68,
+          "words": [
+            {
+              "word": "শহরের",
+              "start": 0.0,
+              "end": 0.6
+            },
+            {
+              "word": "এই",
+              "start": 0.6,
+              "end": 0.72
+            },
+            {
+              "word": "ব্যস্ত",
+              "start": 0.72,
+              "end": 1.16
+            },
+            {
+              "word": "জীবনে",
+              "start": 1.16,
+              "end": 1.68
+            }
+          ]
+        },
+        {
+          "start": 1.96,
+          "end": 3.52,
+          "words": [
+            {
+              "word": "গ্রামের",
+              "start": 1.96,
+              "end": 2.4
+            },
+            {
+              "word": "সেই",
+              "start": 2.4,
+              "end": 2.64
+            },
+            {
+              "word": "খাঁটি",
+              "start": 2.64,
+              "end": 3.16
+            },
+            {
+              "word": "দুধের",
+              "start": 3.16,
+              "end": 3.52
+            }
+          ]
+        },
+        {
+          "start": 3.52,
+          "end": 5.28,
+          "words": [
+            {
+              "word": "হারানো",
+              "start": 3.52,
+              "end": 4.04
+            },
+            {
+              "word": "স্বাদ",
+              "start": 4.04,
+              "end": 4.44
+            },
+            {
+              "word": "কিভাবে",
+              "start": 4.44,
+              "end": 5.0
+            },
+            {
+              "word": "আবার",
+              "start": 5.0,
+              "end": 5.28
+            }
+          ]
+        },
+        {
+          "start": 5.28,
+          "end": 6.28,
+          "words": [
+            {
+              "word": "ফিরে",
+              "start": 5.28,
+              "end": 5.68
+            },
+            {
+              "word": "আসছে",
+              "start": 5.68,
+              "end": 6.28
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-20 at 20.58.51.jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 4.8,
+      "duration": 3.36,
       "transition": "crossfade",
-      "subtitle": {
-        "text": "It allows you to manipulate clips, handle audio, and apply effects programmatically.",
-        "position": "bottom"
-      }
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.6,
+          "words": [
+            {
+              "word": "তা",
+              "start": 0.0,
+              "end": 0.2
+            },
+            {
+              "word": "নিয়েই",
+              "start": 0.2,
+              "end": 0.64
+            },
+            {
+              "word": "আমাদের",
+              "start": 0.84,
+              "end": 1.2
+            },
+            {
+              "word": "আজকের",
+              "start": 1.2,
+              "end": 1.6
+            }
+          ]
+        },
+        {
+          "start": 1.6,
+          "end": 2.8,
+          "words": [
+            {
+              "word": "এই",
+              "start": 1.6,
+              "end": 1.72
+            },
+            {
+              "word": "ছোট্ট",
+              "start": 1.72,
+              "end": 2.24
+            },
+            {
+              "word": "আয়োজন।",
+              "start": 2.24,
+              "end": 2.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "image1.jpg",
+      "voiceover": "main_voice.m4a",
+      "duration": 11.72,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "words": [
+            {
+              "word": "আসলে",
+              "start": 0.0,
+              "end": 0.4
+            },
+            {
+              "word": "গোয়ালি",
+              "start": 0.68,
+              "end": 1.2
+            },
+            {
+              "word": "নামের",
+              "start": 1.2,
+              "end": 1.6
+            },
+            {
+              "word": "দারুণ",
+              "start": 1.6,
+              "end": 2.0
+            }
+          ]
+        },
+        {
+          "start": 2.0,
+          "end": 4.04,
+          "words": [
+            {
+              "word": "একটা",
+              "start": 2.0,
+              "end": 2.24
+            },
+            {
+              "word": "উদ্যোগ",
+              "start": 2.24,
+              "end": 2.72
+            },
+            {
+              "word": "কিভাবে",
+              "start": 2.92,
+              "end": 3.44
+            },
+            {
+              "word": "আজকালকার",
+              "start": 3.44,
+              "end": 4.04
+            }
+          ]
+        },
+        {
+          "start": 4.04,
+          "end": 5.84,
+          "words": [
+            {
+              "word": "এই",
+              "start": 4.04,
+              "end": 4.16
+            },
+            {
+              "word": "যান্ত্রিক",
+              "start": 4.16,
+              "end": 4.64
+            },
+            {
+              "word": "জীবনে",
+              "start": 4.64,
+              "end": 5.12
+            },
+            {
+              "word": "আমাদের",
+              "start": 5.48,
+              "end": 5.84
+            }
+          ]
+        },
+        {
+          "start": 5.84,
+          "end": 8.28,
+          "words": [
+            {
+              "word": "ছোটবেলার",
+              "start": 5.84,
+              "end": 6.56
+            },
+            {
+              "word": "দাদাবাড়ির",
+              "start": 6.56,
+              "end": 7.4
+            },
+            {
+              "word": "বা",
+              "start": 7.48,
+              "end": 7.64
+            },
+            {
+              "word": "নানাবাড়ির",
+              "start": 7.64,
+              "end": 8.28
+            }
+          ]
+        },
+        {
+          "start": 8.28,
+          "end": 9.96,
+          "words": [
+            {
+              "word": "সেই",
+              "start": 8.28,
+              "end": 8.6
+            },
+            {
+              "word": "আসল",
+              "start": 8.6,
+              "end": 9.04
+            },
+            {
+              "word": "গরুর",
+              "start": 9.04,
+              "end": 9.4
+            },
+            {
+              "word": "দুধের",
+              "start": 9.4,
+              "end": 9.96
+            }
+          ]
+        },
+        {
+          "start": 9.96,
+          "end": 11.4,
+          "words": [
+            {
+              "word": "স্বাস্থ্যকর",
+              "start": 9.96,
+              "end": 10.76
+            },
+            {
+              "word": "ঐতিহ্য",
+              "start": 10.76,
+              "end": 11.4
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.48.jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 7.6,
-      "transition": "fade_black",
-      "subtitle": {
-        "text": "It works by treating every image and audio file as a clip object that can be stacked or sequenced.",
-        "position": "bottom"
-      }
+      "duration": 5.16,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.96,
+          "words": [
+            {
+              "word": "আমাদের",
+              "start": 0.0,
+              "end": 0.48
+            },
+            {
+              "word": "এবং",
+              "start": 0.72,
+              "end": 1.0
+            },
+            {
+              "word": "আমাদের",
+              "start": 1.0,
+              "end": 1.32
+            },
+            {
+              "word": "সন্তানদের",
+              "start": 1.32,
+              "end": 1.96
+            }
+          ]
+        },
+        {
+          "start": 1.96,
+          "end": 3.88,
+          "words": [
+            {
+              "word": "জন্য",
+              "start": 1.96,
+              "end": 2.24
+            },
+            {
+              "word": "ফিরিয়ে",
+              "start": 2.24,
+              "end": 2.6
+            },
+            {
+              "word": "আনছে",
+              "start": 2.6,
+              "end": 3.08
+            },
+            {
+              "word": "সেটাই",
+              "start": 3.4,
+              "end": 3.88
+            }
+          ]
+        },
+        {
+          "start": 3.88,
+          "end": 4.8,
+          "words": [
+            {
+              "word": "আজ",
+              "start": 3.88,
+              "end": 4.08
+            },
+            {
+              "word": "আমরা",
+              "start": 4.08,
+              "end": 4.32
+            },
+            {
+              "word": "জানবো।",
+              "start": 4.32,
+              "end": 4.8
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.49 (1).jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 6.8,
-      "transition": "slide_left",
-      "subtitle": {
-        "text": "Phase A: Resource Preparation. You organize your inputs into specific folders: one for Images, one for Voiceovers.",
-        "position": "bottom"
-      }
+      "duration": 9.76,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 2.2,
+          "words": [
+            {
+              "word": "তো",
+              "start": 0.0,
+              "end": 0.28
+            },
+            {
+              "word": "প্রথমত",
+              "start": 0.64,
+              "end": 1.28
+            },
+            {
+              "word": "একটু",
+              "start": 1.56,
+              "end": 1.8
+            },
+            {
+              "word": "ভাবুন",
+              "start": 1.8,
+              "end": 2.2
+            }
+          ]
+        },
+        {
+          "start": 2.2,
+          "end": 4.12,
+          "words": [
+            {
+              "word": "তো",
+              "start": 2.2,
+              "end": 2.4
+            },
+            {
+              "word": "আমাদের",
+              "start": 2.88,
+              "end": 3.2
+            },
+            {
+              "word": "ছোটবেলার",
+              "start": 3.2,
+              "end": 3.88
+            },
+            {
+              "word": "সেই",
+              "start": 3.88,
+              "end": 4.12
+            }
+          ]
+        },
+        {
+          "start": 4.12,
+          "end": 6.4,
+          "words": [
+            {
+              "word": "ঘন",
+              "start": 4.12,
+              "end": 4.6
+            },
+            {
+              "word": "দুধ",
+              "start": 4.6,
+              "end": 4.96
+            },
+            {
+              "word": "তার",
+              "start": 5.36,
+              "end": 5.52
+            },
+            {
+              "word": "প্রাকೃತিকভাবে",
+              "start": 5.52,
+              "end": 6.4
+            }
+          ]
+        },
+        {
+          "start": 6.4,
+          "end": 8.0,
+          "words": [
+            {
+              "word": "মিষ্টি",
+              "start": 6.4,
+              "end": 6.88
+            },
+            {
+              "word": "একটা",
+              "start": 6.88,
+              "end": 7.16
+            },
+            {
+              "word": "ঘ্রাণ",
+              "start": 7.16,
+              "end": 7.56
+            },
+            {
+              "word": "আর",
+              "start": 7.84,
+              "end": 8.0
+            }
+          ]
+        },
+        {
+          "start": 8.0,
+          "end": 9.24,
+          "words": [
+            {
+              "word": "মোটা",
+              "start": 8.0,
+              "end": 8.36
+            },
+            {
+              "word": "সরের",
+              "start": 8.36,
+              "end": 8.84
+            },
+            {
+              "word": "কথা।",
+              "start": 8.84,
+              "end": 9.24
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.49 (2).jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 8.8,
+      "duration": 4.56,
       "transition": "crossfade",
-      "subtitle": {
-        "text": "Instead of hardcoding details, you use a configuration file. This file maps which image corresponds to which voiceover and specifies the Duration.",
-        "position": "bottom"
-      }
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.68,
+          "words": [
+            {
+              "word": "আর",
+              "start": 0.0,
+              "end": 0.24
+            },
+            {
+              "word": "এখনকার",
+              "start": 0.24,
+              "end": 0.76
+            },
+            {
+              "word": "প্যাকেটজাত",
+              "start": 0.76,
+              "end": 1.36
+            },
+            {
+              "word": "দুধের",
+              "start": 1.36,
+              "end": 1.68
+            }
+          ]
+        },
+        {
+          "start": 1.68,
+          "end": 2.72,
+          "words": [
+            {
+              "word": "সাথে",
+              "start": 1.68,
+              "end": 2.0
+            },
+            {
+              "word": "তার",
+              "start": 2.0,
+              "end": 2.2
+            },
+            {
+              "word": "তো",
+              "start": 2.2,
+              "end": 2.36
+            },
+            {
+              "word": "বিশাল",
+              "start": 2.36,
+              "end": 2.72
+            }
+          ]
+        },
+        {
+          "start": 2.72,
+          "end": 4.04,
+          "words": [
+            {
+              "word": "পার্থক্য",
+              "start": 2.72,
+              "end": 3.32
+            },
+            {
+              "word": "তাই",
+              "start": 3.68,
+              "end": 3.84
+            },
+            {
+              "word": "না?",
+              "start": 3.84,
+              "end": 4.04
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.49.jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 6.4,
-      "transition": "fade_black",
-      "subtitle": {
-        "text": "Phase B: Processing the Visuals. Python reads the images and converts them into static video clips.",
-        "position": "bottom"
-      }
+      "duration": 9.32,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.08,
+          "words": [
+            {
+              "word": "আপনাদের",
+              "start": 0.0,
+              "end": 0.36
+            },
+            {
+              "word": "কি",
+              "start": 0.36,
+              "end": 0.52
+            },
+            {
+              "word": "কখনো",
+              "start": 0.52,
+              "end": 0.84
+            },
+            {
+              "word": "মনে",
+              "start": 0.84,
+              "end": 1.08
+            }
+          ]
+        },
+        {
+          "start": 1.08,
+          "end": 2.96,
+          "words": [
+            {
+              "word": "প্রশ্ন",
+              "start": 1.08,
+              "end": 1.44
+            },
+            {
+              "word": "জাগে",
+              "start": 1.44,
+              "end": 1.88
+            },
+            {
+              "word": "আমাদের",
+              "start": 2.16,
+              "end": 2.44
+            },
+            {
+              "word": "শহরের",
+              "start": 2.44,
+              "end": 2.96
+            }
+          ]
+        },
+        {
+          "start": 2.96,
+          "end": 4.64,
+          "words": [
+            {
+              "word": "এই",
+              "start": 2.96,
+              "end": 3.04
+            },
+            {
+              "word": "যান্ত্রিক",
+              "start": 3.04,
+              "end": 3.6
+            },
+            {
+              "word": "প্যাকেটজাত",
+              "start": 3.6,
+              "end": 4.24
+            },
+            {
+              "word": "দুধে",
+              "start": 4.24,
+              "end": 4.64
+            }
+          ]
+        },
+        {
+          "start": 4.88,
+          "end": 6.24,
+          "words": [
+            {
+              "word": "কি",
+              "start": 4.88,
+              "end": 5.08
+            },
+            {
+              "word": "আদৌ",
+              "start": 5.08,
+              "end": 5.44
+            },
+            {
+              "word": "শৈশবের",
+              "start": 5.44,
+              "end": 6.0
+            },
+            {
+              "word": "সেই",
+              "start": 6.0,
+              "end": 6.24
+            }
+          ]
+        },
+        {
+          "start": 6.24,
+          "end": 7.72,
+          "words": [
+            {
+              "word": "আসল",
+              "start": 6.24,
+              "end": 6.64
+            },
+            {
+              "word": "পুষ্টি",
+              "start": 6.64,
+              "end": 7.16
+            },
+            {
+              "word": "বা",
+              "start": 7.16,
+              "end": 7.28
+            },
+            {
+              "word": "স্বাদ",
+              "start": 7.28,
+              "end": 7.72
+            }
+          ]
+        },
+        {
+          "start": 7.8,
+          "end": 8.72,
+          "words": [
+            {
+              "word": "অবশিষ্ট",
+              "start": 7.8,
+              "end": 8.32
+            },
+            {
+              "word": "থাকে?",
+              "start": 8.32,
+              "end": 8.72
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.50 (1).jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 6.8,
+      "duration": 7.52,
       "transition": "crossfade",
-      "subtitle": {
-        "text": "Since images don't have a natural length, the script assigns the duration you defined in your configuration.",
-        "position": "bottom"
-      }
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 2.72,
+          "words": [
+            {
+              "word": "সত্যি",
+              "start": 0.0,
+              "end": 0.32
+            },
+            {
+              "word": "বলতে",
+              "start": 0.32,
+              "end": 0.8
+            },
+            {
+              "word": "অতিরিক্ত",
+              "start": 1.04,
+              "end": 1.52
+            },
+            {
+              "word": "প্রক্রিয়াজাতকরণের",
+              "start": 1.52,
+              "end": 2.72
+            }
+          ]
+        },
+        {
+          "start": 2.72,
+          "end": 4.48,
+          "words": [
+            {
+              "word": "ফলে",
+              "start": 2.72,
+              "end": 3.08
+            },
+            {
+              "word": "প্যাকেটজাত",
+              "start": 3.08,
+              "end": 3.8
+            },
+            {
+              "word": "দুধ",
+              "start": 3.8,
+              "end": 4.08
+            },
+            {
+              "word": "তার",
+              "start": 4.08,
+              "end": 4.48
+            }
+          ]
+        },
+        {
+          "start": 4.48,
+          "end": 6.12,
+          "words": [
+            {
+              "word": "আসল",
+              "start": 4.48,
+              "end": 4.76
+            },
+            {
+              "word": "প্রাকৃতিক",
+              "start": 4.76,
+              "end": 5.4
+            },
+            {
+              "word": "পুষ্টি",
+              "start": 5.4,
+              "end": 5.8
+            },
+            {
+              "word": "প্রায়",
+              "start": 5.8,
+              "end": 6.12
+            }
+          ]
+        },
+        {
+          "start": 6.12,
+          "end": 6.92,
+          "words": [
+            {
+              "word": "হারিয়ে",
+              "start": 6.12,
+              "end": 6.52
+            },
+            {
+              "word": "ফেলে।",
+              "start": 6.52,
+              "end": 6.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "image2.jpg",
+      "voiceover": "main_voice.m4a",
+      "duration": 6.72,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 2.04,
+          "words": [
+            {
+              "word": "দ্বিতীয়ত",
+              "start": 0.0,
+              "end": 0.6
+            },
+            {
+              "word": "চলুন",
+              "start": 0.8,
+              "end": 1.08
+            },
+            {
+              "word": "দেখি",
+              "start": 1.08,
+              "end": 1.48
+            },
+            {
+              "word": "কিভাবে",
+              "start": 1.48,
+              "end": 2.04
+            }
+          ]
+        },
+        {
+          "start": 2.04,
+          "end": 3.48,
+          "words": [
+            {
+              "word": "আমরা",
+              "start": 2.04,
+              "end": 2.36
+            },
+            {
+              "word": "আমাদের",
+              "start": 2.36,
+              "end": 2.64
+            },
+            {
+              "word": "শিশুদের",
+              "start": 2.64,
+              "end": 3.04
+            },
+            {
+              "word": "সাথে",
+              "start": 3.04,
+              "end": 3.48
+            }
+          ]
+        },
+        {
+          "start": 3.72,
+          "end": 5.4,
+          "words": [
+            {
+              "word": "এই",
+              "start": 3.72,
+              "end": 3.84
+            },
+            {
+              "word": "স্বাস্থ্যকর",
+              "start": 3.84,
+              "end": 4.56
+            },
+            {
+              "word": "ঐতিহ্যটা",
+              "start": 4.56,
+              "end": 5.16
+            },
+            {
+              "word": "ভাগ",
+              "start": 5.16,
+              "end": 5.4
+            }
+          ]
+        },
+        {
+          "start": 5.4,
+          "end": 6.12,
+          "words": [
+            {
+              "word": "করে",
+              "start": 5.4,
+              "end": 5.64
+            },
+            {
+              "word": "নিতে",
+              "start": 5.64,
+              "end": 5.84
+            },
+            {
+              "word": "পারি।",
+              "start": 5.84,
+              "end": 6.12
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.50 (2).jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 5.6,
-      "transition": "slide_left",
-      "subtitle": {
-        "text": "To avoid a choppy look, you program a Cross-Fade or Slide effect between clips.",
-        "position": "bottom"
-      }
+      "duration": 3.28,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.6,
+          "words": [
+            {
+              "word": "এই",
+              "start": 0.0,
+              "end": 0.08
+            },
+            {
+              "word": "পুষ্টিগত",
+              "start": 0.08,
+              "end": 0.76
+            },
+            {
+              "word": "ঘাটতির",
+              "start": 0.76,
+              "end": 1.16
+            },
+            {
+              "word": "সমাধান",
+              "start": 1.16,
+              "end": 1.6
+            }
+          ]
+        },
+        {
+          "start": 1.6,
+          "end": 2.84,
+          "words": [
+            {
+              "word": "এই",
+              "start": 1.6,
+              "end": 1.76
+            },
+            {
+              "word": "গোয়ালি",
+              "start": 1.76,
+              "end": 2.16
+            },
+            {
+              "word": "কাজ",
+              "start": 2.16,
+              "end": 2.4
+            },
+            {
+              "word": "করছে।",
+              "start": 2.4,
+              "end": 2.84
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.50 (3).jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 9.2,
-      "transition": "fade_black",
-      "subtitle": {
-        "text": "Phase C: Audio Integration. The script loads your voice file. If you want the images to change exactly when the voiceover changes topics,",
-        "position": "bottom"
-      }
+      "duration": 7.08,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.56,
+          "words": [
+            {
+              "word": "তারা",
+              "start": 0.0,
+              "end": 0.28
+            },
+            {
+              "word": "একেবারে",
+              "start": 0.28,
+              "end": 0.72
+            },
+            {
+              "word": "সরাসরি",
+              "start": 0.72,
+              "end": 1.28
+            },
+            {
+              "word": "গ্রাম",
+              "start": 1.28,
+              "end": 1.56
+            }
+          ]
+        },
+        {
+          "start": 1.56,
+          "end": 3.0,
+          "words": [
+            {
+              "word": "থেকে",
+              "start": 1.56,
+              "end": 1.88
+            },
+            {
+              "word": "দেশি",
+              "start": 1.88,
+              "end": 2.28
+            },
+            {
+              "word": "গরুর",
+              "start": 2.28,
+              "end": 2.6
+            },
+            {
+              "word": "খাঁটি",
+              "start": 2.6,
+              "end": 3.0
+            }
+          ]
+        },
+        {
+          "start": 3.0,
+          "end": 4.84,
+          "words": [
+            {
+              "word": "দুধ",
+              "start": 3.0,
+              "end": 3.16
+            },
+            {
+              "word": "সংগ্রহ",
+              "start": 3.16,
+              "end": 3.64
+            },
+            {
+              "word": "করে",
+              "start": 3.64,
+              "end": 3.96
+            },
+            {
+              "word": "দ্রুততম",
+              "start": 4.24,
+              "end": 4.84
+            }
+          ]
+        },
+        {
+          "start": 4.84,
+          "end": 6.52,
+          "words": [
+            {
+              "word": "সময়ে",
+              "start": 4.84,
+              "end": 5.28
+            },
+            {
+              "word": "শহরে",
+              "start": 5.44,
+              "end": 5.92
+            },
+            {
+              "word": "নিয়ে",
+              "start": 5.92,
+              "end": 6.12
+            },
+            {
+              "word": "আসছে।",
+              "start": 6.12,
+              "end": 6.52
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.50.jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 6.0,
+      "duration": 6.92,
       "transition": "crossfade",
-      "subtitle": {
-        "text": "the script calculates the timestamp of the audio and adjusts the image duration to match.",
-        "position": "bottom"
-      }
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.16,
+          "words": [
+            {
+              "word": "তার",
+              "start": 0.0,
+              "end": 0.16
+            },
+            {
+              "word": "মানে",
+              "start": 0.16,
+              "end": 0.36
+            },
+            {
+              "word": "আমাদের",
+              "start": 0.36,
+              "end": 0.68
+            },
+            {
+              "word": "পরিবারের",
+              "start": 0.68,
+              "end": 1.16
+            }
+          ]
+        },
+        {
+          "start": 1.16,
+          "end": 2.32,
+          "words": [
+            {
+              "word": "শিশুরা",
+              "start": 1.16,
+              "end": 1.6
+            },
+            {
+              "word": "ও",
+              "start": 1.6,
+              "end": 1.68
+            },
+            {
+              "word": "এখন",
+              "start": 1.68,
+              "end": 2.08
+            },
+            {
+              "word": "এই",
+              "start": 2.08,
+              "end": 2.32
+            }
+          ]
+        },
+        {
+          "start": 2.32,
+          "end": 3.88,
+          "words": [
+            {
+              "word": "আসল",
+              "start": 2.32,
+              "end": 2.72
+            },
+            {
+              "word": "স্বাদ",
+              "start": 2.72,
+              "end": 3.12
+            },
+            {
+              "word": "আর",
+              "start": 3.36,
+              "end": 3.48
+            },
+            {
+              "word": "পুষ্টির",
+              "start": 3.48,
+              "end": 3.88
+            }
+          ]
+        },
+        {
+          "start": 3.88,
+          "end": 5.76,
+          "words": [
+            {
+              "word": "সাথে",
+              "start": 3.88,
+              "end": 4.32
+            },
+            {
+              "word": "একদম",
+              "start": 4.32,
+              "end": 4.72
+            },
+            {
+              "word": "সরাসরি",
+              "start": 4.72,
+              "end": 5.32
+            },
+            {
+              "word": "পরিচিত",
+              "start": 5.32,
+              "end": 5.76
+            }
+          ]
+        },
+        {
+          "start": 5.76,
+          "end": 6.32,
+          "words": [
+            {
+              "word": "হতে",
+              "start": 5.76,
+              "end": 5.96
+            },
+            {
+              "word": "পারবে।",
+              "start": 5.96,
+              "end": 6.32
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "WhatsApp Image 2026-04-23 at 17.22.51.jpeg",
       "voiceover": "main_voice.m4a",
-      "duration": 9.2,
-      "transition": "slide_left",
-      "subtitle": {
-        "text": "If you add background music, the script can automatically lower the music volume whenever the voiceover is active and raise it during silences.",
-        "position": "bottom"
-      }
+      "duration": 4.32,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.16,
+          "words": [
+            {
+              "word": "ব্যাপারটা",
+              "start": 0.0,
+              "end": 0.36
+            },
+            {
+              "word": "ভাবুন",
+              "start": 0.36,
+              "end": 0.72
+            },
+            {
+              "word": "তো",
+              "start": 0.72,
+              "end": 0.8
+            },
+            {
+              "word": "একবার",
+              "start": 0.8,
+              "end": 1.16
+            }
+          ]
+        },
+        {
+          "start": 1.56,
+          "end": 3.08,
+          "words": [
+            {
+              "word": "এটি",
+              "start": 1.56,
+              "end": 1.76
+            },
+            {
+              "word": "যেন",
+              "start": 1.76,
+              "end": 2.0
+            },
+            {
+              "word": "কংক্রিটের",
+              "start": 2.0,
+              "end": 2.6
+            },
+            {
+              "word": "শহরে",
+              "start": 2.6,
+              "end": 3.08
+            }
+          ]
+        },
+        {
+          "start": 3.08,
+          "end": 4.08,
+          "words": [
+            {
+              "word": "বোতলবন্দী",
+              "start": 3.08,
+              "end": 3.76
+            },
+            {
+              "word": "করে",
+              "start": 3.76,
+              "end": 4.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image": "image3.jpg",
+      "voiceover": "main_voice.m4a",
+      "duration": 4.16,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.56,
+          "words": [
+            {
+              "word": "আমাদের",
+              "start": 0.0,
+              "end": 0.28
+            },
+            {
+              "word": "সন্তানদের",
+              "start": 0.28,
+              "end": 0.84
+            },
+            {
+              "word": "জন্য",
+              "start": 0.84,
+              "end": 1.16
+            },
+            {
+              "word": "গ্রামের",
+              "start": 1.16,
+              "end": 1.56
+            }
+          ]
+        },
+        {
+          "start": 1.56,
+          "end": 2.76,
+          "words": [
+            {
+              "word": "এক",
+              "start": 1.56,
+              "end": 1.68
+            },
+            {
+              "word": "টুকরো",
+              "start": 1.68,
+              "end": 1.96
+            },
+            {
+              "word": "সতেজ",
+              "start": 1.96,
+              "end": 2.4
+            },
+            {
+              "word": "শৈশব",
+              "start": 2.4,
+              "end": 2.76
+            }
+          ]
+        },
+        {
+          "start": 2.76,
+          "end": 3.52,
+          "words": [
+            {
+              "word": "সব",
+              "start": 2.76,
+              "end": 2.88
+            },
+            {
+              "word": "কে",
+              "start": 2.88,
+              "end": 3.0
+            },
+            {
+              "word": "নিয়ে",
+              "start": 3.0,
+              "end": 3.2
+            },
+            {
+              "word": "আসা।",
+              "start": 3.2,
+              "end": 3.52
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "Gemini_Generated_Image_1wh5p91wh5p91wh5.png",
       "voiceover": "main_voice.m4a",
-      "duration": 12.0,
-      "transition": "fade_black",
-      "subtitle": {
-        "text": "Phase D: Rendering and Export. Python stacks these layers. The bottom layer is the background music, the middle layer is the image sequence, and the top layer is the voiceover.",
-        "position": "bottom"
-      }
+      "duration": 4.32,
+      "transition": "crossfade",
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.24,
+          "words": [
+            {
+              "word": "শহরের",
+              "start": 0.0,
+              "end": 0.44
+            },
+            {
+              "word": "এই",
+              "start": 0.44,
+              "end": 0.52
+            },
+            {
+              "word": "যান্ত্রিক",
+              "start": 0.52,
+              "end": 0.92
+            },
+            {
+              "word": "জীবনে",
+              "start": 0.92,
+              "end": 1.24
+            }
+          ]
+        },
+        {
+          "start": 1.24,
+          "end": 2.84,
+          "words": [
+            {
+              "word": "গোয়ালির",
+              "start": 1.24,
+              "end": 1.72
+            },
+            {
+              "word": "সরাসরি",
+              "start": 1.72,
+              "end": 2.32
+            },
+            {
+              "word": "গ্রাম",
+              "start": 2.32,
+              "end": 2.6
+            },
+            {
+              "word": "থেকে",
+              "start": 2.6,
+              "end": 2.84
+            }
+          ]
+        },
+        {
+          "start": 2.84,
+          "end": 4.04,
+          "words": [
+            {
+              "word": "আসা",
+              "start": 2.84,
+              "end": 3.2
+            },
+            {
+              "word": "এই",
+              "start": 3.2,
+              "end": 3.32
+            },
+            {
+              "word": "খাঁটি",
+              "start": 3.32,
+              "end": 3.72
+            },
+            {
+              "word": "দুধ",
+              "start": 3.72,
+              "end": 4.04
+            }
+          ]
+        }
+      ]
     },
     {
       "image": "Gemini_Generated_Image_wy8uddwy8uddwy8u.png",
       "voiceover": "main_voice.m4a",
-      "duration": 9.2,
+      "duration": 6.94,
       "transition": "crossfade",
-      "subtitle": {
-        "text": "The final step is the Render. Python uses a backend tool called FFmpeg to compress all these elements into a standard .mp4 file.",
-        "position": "bottom"
-      }
-    },
-    {
-      "image": "WhatsApp Image 2026-04-20 at 20.58.49.jpeg",
-      "voiceover": "main_voice.m4a",
-      "duration": 8.4,
-      "transition": "slide_left",
-      "subtitle": {
-        "text": "Why this is better than manual editing? Consistency: Every video will have the exact same resolution, frame rate, and volume levels.",
-        "position": "bottom"
-      }
-    },
-    {
-      "image": "WhatsApp Image 2026-04-23 at 17.22.48.jpeg",
-      "voiceover": "main_voice.m4a",
-      "duration": 8.8,
-      "transition": "crossfade",
-      "subtitle": {
-        "text": "Scalability: Once the script is ready, making 1 video or 100 videos takes almost the same amount of effort from your side.",
-        "position": "bottom"
-      }
-    },
-    {
-      "image": "WhatsApp Image 2026-04-23 at 17.22.49 (1).jpeg",
-      "voiceover": "main_voice.m4a",
-      "duration": 12.4,
-      "transition": "fade_black",
-      "subtitle": {
-        "text": "Randomization: By using a Random logic in your code, you can ensure that even if you use the same images, no two videos look exactly the same due to varying transitions.",
-        "position": "bottom"
-      }
-    },
-    {
-      "image": "WhatsApp Image 2026-04-23 at 17.22.51.jpeg",
-      "voiceover": "main_voice.m4a",
-      "duration": 10.8,
-      "transition": "slide_left",
-      "subtitle": {
-        "text": "The Workflow Diagram. Input: Images + Voiceover + Settings. Processing: Python Script creates a timeline. Effect Layer: Random transitions and audio leveling are applied. Output: Final MP4 video.",
-        "position": "bottom"
-      }
+      "text_chunks": [
+        {
+          "start": 0.0,
+          "end": 1.56,
+          "words": [
+            {
+              "word": "যেন",
+              "start": 0.0,
+              "end": 0.32
+            },
+            {
+              "word": "আমাদের",
+              "start": 0.32,
+              "end": 0.76
+            },
+            {
+              "word": "এবং",
+              "start": 0.76,
+              "end": 1.0
+            },
+            {
+              "word": "পরবর্তী",
+              "start": 1.0,
+              "end": 1.56
+            }
+          ]
+        },
+        {
+          "start": 1.56,
+          "end": 3.64,
+          "words": [
+            {
+              "word": "প্রজন্মের",
+              "start": 1.56,
+              "end": 2.04
+            },
+            {
+              "word": "জন্য",
+              "start": 2.04,
+              "end": 2.4
+            },
+            {
+              "word": "শৈশবের",
+              "start": 2.64,
+              "end": 3.2
+            },
+            {
+              "word": "হারানো",
+              "start": 3.2,
+              "end": 3.64
+            }
+          ]
+        },
+        {
+          "start": 3.64,
+          "end": 5.52,
+          "words": [
+            {
+              "word": "স্বাদ",
+              "start": 3.64,
+              "end": 4.04
+            },
+            {
+              "word": "ও",
+              "start": 4.36,
+              "end": 4.44
+            },
+            {
+              "word": "সুস্বাস্থ্যের",
+              "start": 4.44,
+              "end": 5.2
+            },
+            {
+              "word": "এক",
+              "start": 5.36,
+              "end": 5.52
+            }
+          ]
+        },
+        {
+          "start": 5.52,
+          "end": 6.44,
+          "words": [
+            {
+              "word": "চমৎকার",
+              "start": 5.52,
+              "end": 6.04
+            },
+            {
+              "word": "উপহার।",
+              "start": 6.04,
+              "end": 6.44
+            }
+          ]
+        }
+      ]
     }
   ],
+  "background_music": {
+    "file": "bg_music.mp3",
+    "volume": 0.2,
+    "duck_volume": 0.05
+  },
   "watermark": {
     "enabled": false,
     "file": "logo.png",
@@ -203,13 +1653,5 @@
     "opacity": 0.8,
     "size": 150,
     "margin": 20
-  },
-  "subtitles": {
-    "enabled": true,
-    "default_font": "Arial",
-    "default_font_size": 40,
-    "default_color": "white",
-    "default_bg_color": "rgba(0,0,0,0.6)",
-    "default_position": "bottom"
   }
 }

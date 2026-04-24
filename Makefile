@@ -24,9 +24,10 @@ help:
 
 # Install system and python dependencies
 setup:
-	@echo "[Setup] Installing FFmpeg via Homebrew..."
-	brew install ffmpeg || echo "FFmpeg already installed or Homebrew not found."
-	@echo "[Setup] Installing Python dependencies..."
+	@echo "[Setup] Installing FFmpeg and libraqm via Homebrew..."
+	brew install ffmpeg libraqm || echo "Dependencies already installed or Homebrew not found."
+	@echo "[Setup] Installing Python dependencies (reinstalling Pillow for raqm support)..."
+	$(PIP) install --force-reinstall Pillow
 	$(PIP) install -r requirements.txt
 	@echo "[Setup] Done."
 
