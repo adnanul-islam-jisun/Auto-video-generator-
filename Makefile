@@ -7,7 +7,7 @@ CONFIG = video_config.json
 SRC_DIR = src
 OUTPUT_DIR = output
 
-.PHONY: help setup run preview dry-run test clean
+.PHONY: help setup run preview dry-run test voice_details clean
 
 # Default target
 help:
@@ -20,6 +20,7 @@ help:
 	@echo "  make preview   - Fast low-res 15-second render for quick checking"
 	@echo "  make dry-run   - Validate configuration without rendering"
 	@echo "  make test      - Create sample assets and run a test render"
+	@echo "  make voice_details - Auto-generate voice_details.json using Google Cloud Speech-to-Text"
 	@echo "  make clean     - Remove output videos and Python cache"
 	@echo "=================================================="
 
@@ -61,6 +62,12 @@ test:
 	wm.save('assets/watermark/logo.png')"
 	@echo "[Test] Assets created. Starting render..."
 	$(PYTHON) -m src.main --config $(CONFIG)
+
+# Generate voice details using Google Cloud Speech-to-Text
+voice_details:
+	@echo "[Transcribe] Generating voice details from audio in assets/voiceovers/..."
+	@export GOOGLE_APPLICATION_CREDENTIALS=".credentials/gcp-key.json" && $(PYTHON) -m src.generate_voice_details
+
 
 # Cleanup
 clean:
